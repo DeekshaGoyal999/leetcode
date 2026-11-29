@@ -1,10 +1,10 @@
 class Solution:
     def twoSum(self, nums: List[int], target: int) -> List[int]:
-    #    # brute force method - time O(n2), space- O(1) complexityy
-    #    for i in range(len(nums)):
-    #         for j in range(i+1,len(nums)):
-    #             if nums[i] + nums[j]== target:
-    #                 return [i,j]
+        # brute force method - time O(n2), space- O(1) complexityy
+        for i in range(len(nums)-1):
+            for j in range(i+1,len(nums)):
+                if nums[i] + nums[j]== target:
+                    return [i,j]
         
         # # M-2 Dictionary or hashmap - same thing
         # nums_dict = {}
